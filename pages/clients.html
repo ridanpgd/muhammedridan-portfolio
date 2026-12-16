@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Client Roster | Muhammed Ridan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/main.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand-mark">
+        <span>MUHAMMED RIDAN<span class="dot">.</span></span>
+        <span class="brand-sub">RN Designs</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="strategies.html">Strategies</a></li>
+        <li><a href="branding.html">Branding</a></li>
+        <li><a href="creatives.html">Creatives</a></li>
+        <li><a href="mentorship.html">Mentorship</a></li>
+        <li><a href="clients.html" class="active">Clients</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="contact.html" class="btn btn-blue nav-cta-desktop">Get in Touch</a>
+        <button id="mobileToggle" class="mobile-toggle" aria-label="Open navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobileDrawer" class="mobile-drawer" aria-label="Mobile Navigation">
+      <a href="../index.html">Home</a>
+      <a href="about.html">About &amp; Experience</a>
+      <a href="strategies.html">Branding Strategies</a>
+      <a href="branding.html">Logos &amp; Brand Identity</a>
+      <a href="creatives.html">Creatives &amp; Packaging</a>
+      <a href="mentorship.html">Mentorship Sessions</a>
+      <a href="clients.html">Trusted by 100+ Brands</a>
+      <a href="contact.html" style="color: var(--blue-primary); font-weight: 800;">Get in Touch →</a>
+    </nav>
+  </header>
+
+  <section id="clients" class="section page-section">
+    <div class="container">
+      <div style="text-align: center; max-width: 680px; margin: 0 auto 48px;">
+        <span class="eyebrow">06 / Client Roster</span>
+        <h1 class="section-title">Trusted by 100+ Brands</h1>
+        <p style="color: var(--slate-body); margin-top: 12px;">
+          Collaborating with leading educational institutions, retail brands, healthcare centers, cafés, and startups across India and the GCC.
+        </p>
+      </div>
+
+      <img
+        class="clients-banner"
+        src="../assets/images/clients/logos.png"
+        alt="Collage of client logos"
+        loading="lazy"
+        decoding="async"
+      >
+    </div>
+  </section>
+
+  <script src="../js/navigation.js" defer></script>
+</body>
+</html>

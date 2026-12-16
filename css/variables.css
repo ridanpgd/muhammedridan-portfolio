@@ -1,0 +1,311 @@
+/* ==========================================================================
+   1. DESIGN TOKENS & BASE STYLES
+   ========================================================================== */
+:root {
+  --bg-white: #ffffff;
+  --bg-ice: #f4f7fc;
+  --bg-blue-tint: #ebf1fa;
+  --surface: #ffffff;
+  --surface-soft: #f8faff;
+  --border: #dce4f2;
+  --border-blue: rgba(17, 68, 204, 0.32);
+  --blue-primary: #1144cc;
+  --blue-vibrant: #1d4ed8;
+  --blue-hover: #0e37a6;
+  --blue-soft: #dbeafe;
+  --blue-subtle: rgba(17, 68, 204, 0.08);
+  --navy-ink: #0b1938;
+  --slate-body: #475569;
+  --slate-muted: #64748b;
+  --emerald-ok: #059669;
+  --emerald-bg: #d1fae5;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 9999px;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --container-max: 1220px;
+  --shadow-card: 0 14px 34px -10px rgba(11, 25, 56, 0.08);
+  --shadow-blue: 0 14px 30px -8px rgba(17, 68, 204, 0.28);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-white);
+  color: var(--navy-ink);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2 {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+h3, h4 {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+body {
+  background-color: var(--bg-white);
+  color: var(--navy-ink);
+  overflow-x: hidden;
+  /* Subtle graph-paper / architectural grid matching PDF pages */
+  background-image:
+    linear-gradient(to right, rgba(17, 68, 204, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(17, 68, 204, 0.055) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.section {
+  padding: 92px 0;
+  border-top: 1px solid var(--border);
+  position: relative;
+}
+
+.page-section {
+  padding-top: 132px;
+}
+
+.section-ice {
+  background-color: rgba(244, 247, 252, 0.88);
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--blue-primary);
+  margin-bottom: 10px;
+}
+
+.section-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.95rem, 3.8vw, 2.95rem);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: var(--navy-ink);
+}
+
+.section-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 52px;
+}
+
+.section-lead {
+  color: var(--slate-body);
+  max-width: 490px;
+  font-size: 0.98rem;
+}
+
+/* ==========================================================================
+   2. BUTTONS & PILL BADGES
+   ========================================================================== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 13px 26px;
+  border-radius: var(--radius-pill);
+  font-size: 0.92rem;
+  font-weight: 700;
+  cursor: pointer;
+  border: 1.5px solid transparent;
+  transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn-blue {
+  background-color: var(--blue-primary);
+  color: #ffffff;
+  box-shadow: var(--shadow-blue);
+}
+
+.btn-blue:hover {
+  background-color: var(--blue-hover);
+}
+
+.btn-outline {
+  background-color: #ffffff;
+  color: var(--navy-ink);
+  border-color: var(--border);
+  box-shadow: 0 4px 12px rgba(11, 25, 56, 0.04);
+}
+
+.btn-outline:hover {
+  border-color: var(--blue-primary);
+  color: var(--blue-primary);
+  background-color: var(--surface-soft);
+}
+
+.pill-badge {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  max-width: 100%;
+  padding: 7px 14px;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  background-color: var(--blue-soft);
+  color: var(--blue-primary);
+  border: 1px solid rgba(17, 68, 204, 0.18);
+}
+
+.pulse-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--blue-primary);
+  box-shadow: 0 0 0 4px rgba(17, 68, 204, 0.2);
+}
+
+/* ==========================================================================
+   3. PLACEHOLDER IMAGE COMPONENT (CRISP WHITE & BLUE BLUEPRINT STYLE)
+   ========================================================================== */
+.placeholder-box {
+  position: relative;
+  background:
+    radial-gradient(circle at 85% 15%, rgba(17, 68, 204, 0.08), transparent 55%),
+    linear-gradient(155deg, #ffffff 0%, #eef4ff 100%);
+  border: 1.5px dashed rgba(17, 68, 204, 0.42);
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 26px 20px;
+  overflow: hidden;
+  transition: border-color 0.25s ease, background-color 0.25s ease;
+}
+
+.placeholder-box::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(to right, rgba(17, 68, 204, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(17, 68, 204, 0.05) 1px, transparent 1px);
+  background-size: 20px 20px;
+  pointer-events: none;
+}
+
+.card:hover .placeholder-box,
+.identity-card:hover .placeholder-box,
+.creative-item:hover .placeholder-box {
+  border-color: var(--blue-primary);
+}
+
+.placeholder-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  background: var(--blue-soft);
+  border: 1px solid rgba(17, 68, 204, 0.2);
+  color: var(--blue-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+  position: relative;
+  z-index: 1;
+}
+
+.placeholder-tag {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--blue-primary);
+  background: #ffffff;
+  border: 1px solid rgba(17, 68, 204, 0.2);
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  margin-bottom: 8px;
+  position: relative;
+  z-index: 1;
+}
+
+.placeholder-label {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  color: var(--navy-ink);
+  max-width: 290px;
+  position: relative;
+  z-index: 1;
+}
+
+.placeholder-dim {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  color: var(--slate-muted);
+  margin-top: 6px;
+  position: relative;
+  z-index: 1;
+}

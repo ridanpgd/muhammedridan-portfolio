@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Logos &amp; Brand Identity | Muhammed Ridan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/main.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand-mark">
+        <span>MUHAMMED RIDAN<span class="dot">.</span></span>
+        <span class="brand-sub">RN Designs</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="strategies.html">Strategies</a></li>
+        <li><a href="branding.html" class="active">Branding</a></li>
+        <li><a href="creatives.html">Creatives</a></li>
+        <li><a href="mentorship.html">Mentorship</a></li>
+        <li><a href="clients.html">Clients</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="contact.html" class="btn btn-blue nav-cta-desktop">Get in Touch</a>
+        <button id="mobileToggle" class="mobile-toggle" aria-label="Open navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobileDrawer" class="mobile-drawer" aria-label="Mobile Navigation">
+      <a href="../index.html">Home</a>
+      <a href="about.html">About &amp; Experience</a>
+      <a href="strategies.html">Branding Strategies</a>
+      <a href="branding.html">Logos &amp; Brand Identity</a>
+      <a href="creatives.html">Creatives &amp; Packaging</a>
+      <a href="mentorship.html">Mentorship Sessions</a>
+      <a href="clients.html">Trusted by 100+ Brands</a>
+      <a href="contact.html" style="color: var(--blue-primary); font-weight: 800;">Get in Touch →</a>
+    </nav>
+  </header>
+
+  <section id="branding" class="section section-ice page-section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="eyebrow">03 / Logos &amp; Brand Identity</span>
+          <h1 class="section-title">Branding</h1>
+        </div>
+        <p class="section-lead">
+          Cohesive logo systems, color palettes, and real-world brand applications engineered for memorability and trust.
+        </p>
+      </div>
+
+      <div class="identity-grid">
+        <article class="identity-card">
+          <div class="identity-visual">
+            <img src="../assets/images/branding/img1.png" alt="Fabby.co Cake Boxes, Carry Bag &amp; Chef Apron" loading="lazy" decoding="async" />
+          </div>
+
+          <div class="identity-body">
+            <div>
+              <span class="identity-sector">Cake &amp; Bakery Brand</span>
+              <h2 class="identity-name">Fabby.co</h2>
+              <p class="identity-tagline">"Made to Make You Smile" • "Baked with Heart"</p>
+              <p class="identity-desc">
+                Built around homemade goodness and sweet moments, pairing playful typography with baking-inspired elements in Cream, Brownie, and Honey Gold across logo, packaging, and brand applications.
+              </p>
+            </div>
+            <button type="button" class="modal-trigger-btn" onclick="openIdentityModal('fabby')">
+              <span>View Identity Breakdown</span>
+              <span>→</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="identity-card">
+          <div class="identity-visual">
+            <img src="../assets/images/branding/img2.png" alt="Shifa Al-Madain 3D Wall Sign, Medical Scrubs &amp; Stationery" loading="lazy" decoding="async" />
+          </div>
+
+          <div class="identity-body">
+            <div>
+              <span class="identity-sector">Medical Center • Jeddah, Saudi Arabia</span>
+              <h2 class="identity-name">Shifa Al-Madain</h2>
+              <p class="identity-tagline">Healthcare &amp; Professional Care Identity</p>
+              <p class="identity-desc">
+                Designed to communicate trust, care, and professionalism with an abstract growth &amp; human-connection symbol in healing green and blue, paired with serif typography and versatile logo variations.
+              </p>
+            </div>
+            <button type="button" class="modal-trigger-btn" onclick="openIdentityModal('shifa')">
+              <span>View Identity Breakdown</span>
+              <span>→</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="identity-card">
+          <div class="identity-visual">
+            <img src="../assets/images/branding/img1.png" alt="Traditionals T Monogram Shopping Bag, Hang Tags &amp; Boutique Sign" loading="lazy" decoding="async" />
+          </div>
+
+          <div class="identity-body">
+            <div>
+              <span class="identity-sector">Premium Clothing Brand</span>
+              <h2 class="identity-name">Traditionals</h2>
+              <p class="identity-tagline">"Opulence at its Finest"</p>
+              <p class="identity-desc">
+                Built around a distinctive 'T' monogram creatively integrated with shirt-inspired collar and button details in black and luxurious gold, positioning the brand where tradition meets contemporary luxury.
+              </p>
+            </div>
+            <button type="button" class="modal-trigger-btn" onclick="openIdentityModal('traditionals')">
+              <span>View Identity Breakdown</span>
+              <span>→</span>
+            </button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brand Identity Case Study Modal -->
+  <div id="identityModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalBrandTitle">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <span id="modalSector" class="eyebrow" style="margin-bottom: 0;">Brand Identity System</span>
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close modal">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-visual">
+          <img id="modalMockupImg" src="../assets/images/branding/img1.png" alt="Brand Identity Presentation" />
+        </div>
+
+        <div>
+          <h3 id="modalBrandTitle" class="section-title" style="font-size: 1.85rem;">Brand Name</h3>
+          <p id="modalTagline" class="identity-tagline" style="margin-top: 4px;">Tagline</p>
+        </div>
+
+        <p id="modalDesc" style="color: var(--slate-body); font-size: 0.94rem;"></p>
+
+        <div style="background: var(--bg-ice); border: 1px solid var(--border); border-radius: 14px; padding: 16px;">
+          <div style="font-family: var(--font-mono); font-size: 0.75rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.12em; color: var(--slate-muted);">
+            Color Palette &amp; Brand Deliverables
+          </div>
+          <div id="modalSwatches" class="swatches" style="margin-top: 10px;"></div>
+          <div id="modalDeliverables" class="modal-deliverables"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/navigation.js" defer></script>
+  <script src="../js/identity-modal.js" defer></script>
+</body>
+</html>

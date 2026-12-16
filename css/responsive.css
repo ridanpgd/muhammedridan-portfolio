@@ -1,0 +1,179 @@
+/* ==========================================================================
+   RESPONSIVE BREAKPOINTS (LOADED LAST IN main.css)
+   ========================================================================== */
+
+@media (max-width: 1024px) {
+  .nav-links,
+  .nav-cta-desktop,
+  .brand-sub {
+    display: none;
+  }
+
+  .mobile-toggle {
+    display: inline-flex;
+  }
+}
+
+/* Stack Hero vertically when columns would shrink below standard minimum */
+@media (max-width: 960px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .hero-content {
+    display: contents;
+  }
+
+  .hero-intro {
+    order: 1;
+  }
+
+  .hero-bio {
+    order: 2;
+    margin-bottom: 4px;
+  }
+
+  .hero-portrait-wrap {
+    order: 3;
+  }
+
+  .stats-row {
+    order: 4;
+    margin-bottom: 4px;
+  }
+
+  .hero-cta-row {
+    order: 5;
+    margin-bottom: 4px;
+  }
+
+  .hero-contacts {
+    order: 6;
+  }
+
+  .hero-slideshow {
+    height: 420px;
+  }
+
+  .studio-float-badge {
+    left: 16px;
+    bottom: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 20px;
+  }
+
+  .hero {
+    padding: 104px 0 60px;
+  }
+
+  .pill-badge {
+    border-radius: 14px;
+    padding: 8px 14px;
+    line-height: 1.4;
+  }
+
+  .section-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 36px;
+  }
+
+  .section {
+    padding: 64px 0;
+  }
+
+  .page-section,
+  .contact-footer.page-section {
+    padding-top: 104px;
+  }
+
+  .contact-footer {
+    padding: 64px 0 40px;
+  }
+
+  .panel,
+  .card,
+  .skill-group,
+  .form-card {
+    padding: 22px;
+  }
+
+  .filter-bar {
+    width: 100%;
+  }
+
+  .filter-btn {
+    flex: 1 1 160px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .hero-title {
+    font-size: clamp(2.5rem, 12vw, 3.5rem);
+  }
+
+  .hero-slideshow {
+    height: 360px;
+  }
+
+  .studio-float-badge {
+    left: 12px;
+    bottom: 12px;
+    padding: 10px 14px;
+    gap: 10px;
+    max-width: calc(100% - 24px);
+  }
+
+  .hero-cta-row .btn {
+    width: 100%;
+  }
+
+  .stats-row {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .stat-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 18px;
+    border-top: 1.5px solid var(--border);
+    border-left: 4px solid var(--blue-primary);
+  }
+
+  .stat-num {
+    font-size: 1.7rem;
+  }
+
+  .stat-label {
+    margin-top: 0;
+    font-size: 0.88rem;
+    text-align: right;
+  }
+
+  .modal-dialog {
+    max-height: 90vh;
+  }
+
+  .modal-body {
+    padding: 18px;
+  }
+
+  .footer-bottom {
+    margin-top: 40px;
+    flex-direction: column;
+    text-align: center;
+  }
+}
